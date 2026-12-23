@@ -6,6 +6,10 @@ A web-based repository and management system developed to preserve, organise and
 
 The system provides a centralised digital platform for managing and accessing Gurindam collections through a user-friendly interface.
 
+## Collection search
+
+![Gurindam collection search with a theme filter, a field for title, author or keyword, and a sort menu](docs/screenshots/collection-search.webp)
+
 ## Project Objectives
 
 - Digitise and preserve traditional Malay literary works.
