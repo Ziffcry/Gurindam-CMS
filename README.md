@@ -8,6 +8,8 @@ The system provides a centralised digital platform for managing and accessing Gu
 
 ## Collection search
 
+[Explore the reader, contributor and administrator screens (PDF, 24 pages)](docs/Gurindam-CMS-UI.pdf)
+
 ![Gurindam collection search with a theme filter, a field for title, author or keyword, and a sort menu](docs/screenshots/collection-search.webp)
 
 ## Project Objectives
